@@ -11,3 +11,9 @@ services:
       POSTGRES_DB: backend_labs
     ports:
       - "5432:5432"
+nginx:
+    image: nginx:latest
+    ports:
+      - "8080:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
